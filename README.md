@@ -44,12 +44,12 @@ Total: **12,378** lines of code across **158** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 0 | 14 | 1 | 2 | 1 | 15 |
-| last720d | 2024-12-22 | 7 | 164 | 10 | 4 | 6 | 170 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 0 | 14 | 1 | 2 | 1 | 15 |
+| last720d | 2024-12-23 | 7 | 164 | 10 | 4 | 6 | 170 |
 
 ## Improve this data
 
@@ -60,4 +60,4 @@ Install metadata for glues lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:34:20Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:09:26Z._
