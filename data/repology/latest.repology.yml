@@ -10,23 +10,6 @@
     - orhun@aur
   licenses:
     - Apache-2.0
-- repo: fedora_39
-  subrepo: release
-  srcname: glues
-  binnames:
-    - glues
-    - glues-devel
-    - glues-debuginfo
-    - glues-debugsource
-  visiblename: glues
-  version: "1.5"
-  origversion: 1.5-9.20200105git44cb7c6.fc39
-  status: ignored
-  summary: GLU port for OpenGL ES
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: glues
